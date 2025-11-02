@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "MinGW",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/raylib/raylib-5.5_win64_mingw-w64/include"
+      ],
+      "defines": [],
+      "compilerPath": "C:/winlibs/mingw64/bin/g++.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
